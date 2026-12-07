@@ -446,6 +446,9 @@ int main() {
     return 0;
 }
 ```
+<br>
+<img width="1073" height="504" alt="image" src="https://github.com/user-attachments/assets/9be37241-2122-41f1-86df-abd98f4932f7" />
+<br><br>Рисунок 4 - Результат выполнения кода
 
 **Контрольные вопросы:**
 1. Что такое AVL-дерево? В чем его отличие от обычного BST?
